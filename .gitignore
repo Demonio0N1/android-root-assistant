@@ -1,0 +1,21 @@
+# Herramientas externas (se instalan con ./setup.sh o desde la app)
+tools/gnsf/
+tools/venv/
+tools/Heimdall/
+tools/bin/
+
+# Node
+node_modules/
+
+# Logs y temporales
+*.log
+.DS_Store
+
+# Firmware e imágenes — NUNCA subir (pesado y específico de tu equipo)
+*.img
+*.tar
+*.tar.md5
+*.enc2
+*.enc4
+*.zip
+*.apk

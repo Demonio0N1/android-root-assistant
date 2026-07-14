@@ -1,0 +1,28 @@
+{
+  "name": "android-root-assistant",
+  "version": "1.0.0",
+  "description": "Asistente local (macOS y Linux) para rootear Android paso a paso, con detección del teléfono en vivo y automatización de Heimdall/Magisk. Detecta también si el equipo ya tiene root.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "setup": "bash setup.sh"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "os": [
+    "darwin",
+    "linux"
+  ],
+  "keywords": [
+    "android",
+    "root",
+    "magisk",
+    "heimdall",
+    "samsung",
+    "adb",
+    "fastboot"
+  ],
+  "license": "MIT",
+  "dependencies": {}
+}
